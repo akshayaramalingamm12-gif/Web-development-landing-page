@@ -7,7 +7,6 @@ The task focuses on creating a responsive and user-friendly landing page.
 ## Technologies Used
 - HTML
 - CSS
-- JavaScript
 
 ## Features
 - Responsive design
